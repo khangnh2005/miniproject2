@@ -69,10 +69,17 @@
         width: 80%;
         max-width: 80%;
         overflow: hidden;
+        
+    padding: 20px;
+    padding-inline: 45px;
     }
 
     .header .inner-wrap .task {
         display: none;
+    }
+
+    .menu {
+        display: block !important;
     }
 }
 
